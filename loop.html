@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Familieloop - Schoolfestival</title>
+<style>
+:root{--accent:#ff6b6b;--dark:#0f1724;--muted:#536878;--card:#ffffff}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.45;color:var(--dark);margin:0;background:#f6f9fb}
+header{background:linear-gradient(90deg,var(--accent),#ffa94d);color:white;padding:28px 16px}
+.container{max-width:980px;margin:0 auto;padding:16px}
+h1{margin:0 0 6px;font-size:28px}
+p.lead{margin:0;font-size:15px;opacity:.95}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.card{background:var(--card);border-radius:12px;padding:12px;box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.stand-title{display:flex;align-items:center;gap:10px;font-weight:600}
+.small{font-size:13px;color:var(--muted)}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+.btn-primary{background:var(--dark);color:white}
+.btn-ghost{background:transparent;border:1px solid rgba(15,23,36,.08)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.hero-row{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.hero-actions{margin-top:12px}
+.stand-actions{margin-top:10px;display:flex;gap:8px}
+details{margin-top:8px}
+ul{padding-left:18px;margin:8px 0}
+footer{padding:18px 0;text-align:center;color:var(--muted);font-size:13px}
+.materials{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#eef6ff;padding:6px 10px;border-radius:999px;font-size:13px}
+/* responsive hero */
+@media(min-width:860px){.hero{display:flex;gap:22px;align-items:center}}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<div class="hero">
+<div>
+<h1>Familieloop - Schoolfestival</h1>
+<p class="lead">6 leuke haltes, voor jong en oud. Stop, voer een opdracht uit en ga verder. Geen druk — vooral plezier!</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#inschrijven">Inschrijven</a>
+<a class="btn btn-ghost" href="#parcours">Parcours & opdrachten</a>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+
+<main class="container">
+<section id="over" class="card" style="margin-top:-34px">
+<h2 style="margin-top:0">Hoe het werkt</h2>
+<p class="small">Families starten in waves van 3 minuten. Op het parcours staan haltes ("stands") waar je stopt en samen een korte opdracht uitvoert. Iedereen krijgt een medaille aan de finish.</p>
+<div style="margin-top:10px">
+<strong>Praktisch:</strong>
+<ul>
+<li>Afstanden: 250m (kids), 1.5 km (familievariant).</li>
+<li>Ritme: 6 haltes, ±15–25 minuten in totaal.</li>
+<li>Vrijwilligers sturen de opdrachten kort toe.</li>
+</ul>
+</div>
+</section>
+
+
+<section id="parcours" style="margin-top:16px">
+<h2>Parcours & opdrachten</h2>
+<p class="small">Hieronder vind je de 6 haltes met korte uitleg en materiaal. Klik op "Toon" voor tips en variaties.</p>
+
+
+<div class="grid" style="margin-top:12px">
+<!-- Stand 1 -->
+<div class="card">
+<div class="stand-title">🎯 Mikstand</div>
+<div class="small">Opdracht: Gooi 3 ballen in een emmer of door een hoepel.</div>
+<div class="stand-actions">
+<a class="btn btn-ghost" href="#" onclick="event.preventDefault();document.getElementById('mik').scrollIntoView({behavior:'smooth'})">Details</a>
+</div>
+</div>
+
+
+<!-- Stand 2 -->
+<div class="card">
+<div class="stand-title">🧩 Puzzelstand</div>
+<div class="small">Opdracht: Los in duo een kleine puzzel (9–12 stukken) of rebus op.</div>
+<div class="stand-actions">
+<button class="btn btn-ghost" onclick="toggleDetails('puzzel')">Toon</button>
+</div>
+<details id="puzzel" style="display:none">
+<summary class="small">Tips</summary>
+<p class="small">Voor kinderen: grote stukken en illustratieve tekeningen. Voor volwassenen: kleine rebus met een leuke boodschap.</p>
+</details>
+</div>
+</html>
